@@ -1,2 +1,3 @@
-StudyMate v1.0 통합 업데이트 후보
-기존 studymate 저장소에 index.html, app.js, sw.js, manifest.json, icon.png, README.txt만 업로드. 기존 cloud-config.js는 절대 교체하지 마세요. SQL 변경 불필요. 기존 설정 키와 인증 저장소 유지. 기존 앱 데이터 자동 수집 없음. 외부 앱 iframe은 제공 사이트 정책에 따라 실패할 수 있음. 학습 기록/계획/독해 노트는 기존 sm_settings JSON에 수동 저장 및 불러오기. 백업 먼저 실행. 공유 기기에서는 로컬 데이터가 남으므로 주의. AI 코칭은 규칙 기반이며 실제 AI 미연동. 실제 iPad 및 Supabase 테스트 필요.
+StudyMate v1.3 update
+Back up v1.0 locally and to cloud before updating. Replace the six files in the existing StudyMate repository. Keep cloud-config.js and existing Supabase schema and app deployments unchanged. No SQL required.
+Screen-use records count visible internal module time in whole minutes; leaving the module or hiding the app ends a session. External tabs and actual quiz outcomes are not collected. Login remains separate for each module. Sync remains manual. Restore operations save a local previous-state snapshot; undo is available in settings. Test on iPad and iPhone before relying on the update.
